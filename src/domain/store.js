@@ -2,11 +2,11 @@ const storageKey = 'heartbeats-quiz-state';
 const initialState = () => ({ answers: {}, currentIndex: 0 });
 const resultStorageKey = 'heartbeats-result-cache';
 
-export function createQuizStore(storage) {
-  let state = loadState(storage);
+export function createQuizStore(storage, key = storageKey) {
+  let state = loadState(storage, key);
 
   function save() {
-    storage.setItem(storageKey, JSON.stringify(state));
+    storage.setItem(key, JSON.stringify(state));
   }
 
   return {
@@ -31,13 +31,16 @@ export function createQuizStore(storage) {
   };
 }
 
-function loadState(storage) {
+function loadState(storage, key = storageKey) {
   try {
-    const saved = storage.getItem(storageKey);
+    const saved = storage.getItem(key);
     if (!saved) return initialState();
     const parsed = JSON.parse(saved);
     if (!isPlainObject(parsed) || !isPlainObject(parsed.answers)) return initialState();
-    return { answers: parsed.answers, currentIndex: Number.isInteger(parsed.currentIndex) ? parsed.currentIndex : 0 };
+    return {
+      answers: parsed.answers,
+      currentIndex: Number.isInteger(parsed.currentIndex) ? parsed.currentIndex : 0,
+    };
   } catch {
     return initialState();
   }
