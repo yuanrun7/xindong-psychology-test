@@ -1,0 +1,23 @@
+:root {
+  --coral: #D85E89;
+  --mist-blue: #7186AD;
+  --cream: #FFF9F3;
+  --ink: #2D3047;
+  --muted: #667085;
+  --blush: #F7DCE6;
+  --lilac: #E9E3F6;
+  --line: rgba(112, 91, 115, .13);
+  --surface: rgba(255, 255, 255, .72);
+  --shadow: 0 18px 50px rgba(93, 69, 98, .13);
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 72px;
+  --font: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --serif: "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>心动心理测试</title>
+    <link rel="stylesheet" href="./assets/css/tokens.css" />
+    <link rel="stylesheet" href="./assets/css/base.css" />
+    <link rel="stylesheet" href="./assets/css/components.css" />
+    <link rel="stylesheet" href="./assets/css/pages.css" />
+  </head>
+  <body>
+    <div id="app" aria-busy="true">
+      <main class="app-shell loading-shell" data-loading-status="true" aria-label="页面加载中" aria-live="polite">
+        <div class="skeleton skeleton-header"></div>
+        <div class="skeleton skeleton-title"></div>
+        <div class="skeleton skeleton-copy"></div>
+        <div class="skeleton skeleton-copy short"></div>
+        <div class="skeleton skeleton-action"></div>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
